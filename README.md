@@ -50,3 +50,52 @@ CMS propio, ligero y minimalista, con el que publico en [jeftezmont.me](https://
 [jeftezmont.me](https://jeftezmont.me)
 · [Instagram](https://instagram.com/jeftezmont)
 · [cvltmag](https://instagram.com/cvltmag)
+
+---
+
+## English
+
+**Imagine Some Noise, Off Mute**
+
+Founder of [Grupo ISNOM](https://isnom.org). I design and build software, systems, and independent media from Mexico City.
+
+### Now
+
+**[Grupo ISNOM](https://isnom.org)**  
+A creative lab for technology and design. Software, SaaS, and AI development, enterprise hardware, infrastructure, and technical support.
+
+**[cvltmag](https://cvltmag.net)**  
+An independent publication. It publishes the daily newsletter [In the Loop](https://cvltmag.net/newsletter).
+
+**[Radio Michi](https://radiomichi.net)**  
+A podcast of absurd, sarcastic humor about news from Mexico. I write and host it with Matsuo Sin Mats and Ray “Ukumi” García.
+
+**[Tierra Prometida](https://tierraprometida.net)**  
+A Bible study site. I’m also building a Bible app in Swift/SwiftUI and a desktop client in Rust.
+
+### Products
+
+**Shalah** — [send.isnom.org](https://send.isnom.org)  
+A self-hosted platform for sending files securely. sendOS, by ISNOM Studios. The name comes from the Hebrew שָׁלַח (*shalach*): to send, to dispatch, to set something on its way.
+
+**storeOS**  
+Grupo ISNOM’s quoting and sales system.
+
+**MIRSA** — [mirsa.isnom.org](https://mirsa.isnom.org)
+
+**[isnomCMS](https://github.com/jeftezmont/isnomCMS)**  
+A lightweight, minimalist CMS of my own, which I use to publish [jeftezmont.me](https://jeftezmont.me).
+
+### Archive
+
+**[.AuroraBorealis](https://github.com/jeftezmont/.AuroraBorealis)** — Genetic-algorithm AI, built in Processing.
+
+**[.isnomBOT](https://github.com/jeftezmont/.isnomBOT)** — A Discord bot for the ISNOM and RedStorm family of servers.
+
+**[RSWW3](https://github.com/jeftezmont/RSWW3)** — A RedStorm server inspired by a hypothetical World War III.
+
+### Contact
+
+[jeftezmont.me](https://jeftezmont.me)
+· [Instagram](https://instagram.com/jeftezmont)
+· [cvltmag](https://instagram.com/cvltmag)
