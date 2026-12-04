@@ -32,7 +32,8 @@ Plataforma self-hosted para enviar archivos de forma segura. sendOS, por ISNOM S
 **storeOS**  
 Sistema de cotizaciones y ventas de Grupo ISNOM.
 
-**MIRSA** — [mirsa.isnom.org](https://mirsa.isnom.org)
+**MIRSA** — [mirsautopartes.com.mx](https://mirsautopartes.com.mx)  
+Autopartes, catálogo y ventas en línea.
 
 **[isnomCMS](https://github.com/jeftezmont/isnomCMS)**  
 CMS propio, ligero y minimalista, con el que publico en [jeftezmont.me](https://jeftezmont.me).
@@ -81,7 +82,8 @@ A self-hosted platform for sending files securely. sendOS, by ISNOM Studios. The
 **storeOS**  
 Grupo ISNOM’s quoting and sales system.
 
-**MIRSA** — [mirsa.isnom.org](https://mirsa.isnom.org)
+**MIRSA** — [mirsautopartes.com.mx](https://mirsautopartes.com.mx)  
+Auto parts, catalog, and online sales.
 
 **[isnomCMS](https://github.com/jeftezmont/isnomCMS)**  
 A lightweight, minimalist CMS of my own, which I use to publish [jeftezmont.me](https://jeftezmont.me).
